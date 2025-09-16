@@ -1,36 +1,24 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Seven Wonders Gallery – Intercepting Routes
 
-## Getting Started
+Dünyanın 7 harikasının listelendiği bir **galeri** uygulaması.  
+Kartlara tıklanınca **modal** açılır; modal içinde **kapat** ve **yenile** butonları bulunur.  
+**Yenile** butonu detay sayfasına yönlendirir. Bu proje, **Next.js Intercepting Routes** özelliğini göstermek için hazırlandı.
 
-First, run the development server:
+## Özellikler
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- 7 harikanın listelendiği galeri
+- Modal önizleme (intercepting routes)
+- Modal kapatma ve yenileme (detay sayfasına geçiş)
+- Tam sayfa detay görünümü
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Teknolojiler
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+- Next.js 15 (App Router)
+- React
+- Tailwind CSS
+- next/image & next/link
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Ekran Görüntüsü / GIF
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+![](src/app/assets/ekran.gif)
+# sevenWondersGallery-interceptingRoutes-nextJs
