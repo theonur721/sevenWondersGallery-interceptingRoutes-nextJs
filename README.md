@@ -18,7 +18,8 @@ Kartlara tıklanınca **modal** açılır; modal içinde **kapat** ve **yenile**
 - Tailwind CSS
 - next/image & next/link
 
+---
+
 ## Ekran Görüntüsü / GIF
 
 ![](src/app/assets/ekran.gif)
-# sevenWondersGallery-interceptingRoutes-nextJs
